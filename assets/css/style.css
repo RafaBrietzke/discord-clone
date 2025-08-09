@@ -1,0 +1,230 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Open Sans", Arial, Helvetica, sans-serif;
+}
+
+.luckiest-guy-regular {
+    font-family: "Luckiest Guy", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  .header-container{
+    background-image: url("../img/section-01.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 580px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .header-container-infos{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: #fff;
+    width: 760px;
+    height: 270px;
+  }
+
+  .header-container-infos h1{
+    font-size: 56px;
+    width: 320px;
+    text-align: center;
+  }
+
+  .header-container-infos p{
+    font-size: 16px;
+    text-align: center;
+    margin-top: 25px;
+  }
+
+  .buttons-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 15px;
+    gap: 30px;
+  }
+
+  .button button{
+    border: none;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 50px;
+    color: #23272A;
+    font-size: 16px;
+
+  }
+
+  .button.dark button{
+    background-color: #23272A;
+    color: #fff;
+  }
+
+  .container-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px clamp(50px, 15vw, 300px);
+    gap: 40px;
+  }
+
+  .container-content figure{
+    flex: 1 1 50%;
+    max-width: 100%;
+  }
+
+  .container-content figure img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+
+.container-content .content {
+    flex: 1 1 50%; 
+}
+
+  .container-content.content-vertical{
+    text-align: center;
+    flex-direction: column;
+    padding: 50px clamp(50px, 15vw, 300px);
+  }
+
+  .container-content.content-vertical .content{
+    max-width: 800px;
+  }
+
+  .container-content.content-vertical .content h3{
+    margin: 0 100px 20px 100px;
+    line-height: 1.0;
+  }
+
+  .container-content.content-vertical figure{
+    flex: 1 1 50%;
+    max-width: 100%;
+    /* width: 100%;
+    max-width: 800px; */
+  }
+
+  .container-content.content-vertical figure img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    /* width: clamp(250px, 80%, 800px);
+    height: auto;
+    min-width: 250px;
+    display: block;
+    margin: 0 auto; */
+  }
+
+  .container-content.content-vertical .content {
+    flex: 1 1 50%; 
+}
+
+  .light{
+    background-color: #fff;
+  }
+
+  .gray{
+    background-color: #f6f6f6;
+  }
+
+  .container-content .content h3{
+    font-size: 40px;
+    font-weight: 800;
+    font-style: ExtraBold;
+    margin-bottom: 12px;
+    line-height: 1.6;
+  }
+
+  .container-content .content p{
+    font-size: 16px;
+    font-weight: 400;
+    font-style: regular;
+    line-height: 1.5;
+  }
+
+  footer{
+    background-color: #23272A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .footer-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 260px;
+    height: 65px;
+    padding: 70px;
+  }
+
+  .footer-container img{
+    width: 100%;
+    color: #fff;
+  }
+
+  @media (max-width:1024px){
+    .container-content{
+        flex-direction: column;
+        padding: 30px 10%;
+        gap: 20px;
+      }
+
+      .container-content figure,
+      .container-content .content {
+        flex: none;
+        max-width: 100%;
+    }
+
+    .container-content.content-vertical{
+        text-align: left;
+    }
+
+
+    .container-content.content-vertical .content h3{
+        margin: 0 0 20px 0;
+    }
+
+    .header-container-infos {
+        width: 90%;
+    }
+
+    .header-container-infos h1 {
+        font-size: 36px;
+        width: 100%;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .container-content .content h3 {
+        font-size: 28px;
+    }
+
+    .container-content .content p {
+        font-size: 14px;
+    }
+
+    .buttons-container {
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .button{
+        width: 100%;
+
+      }
+
+    .button button{
+        width: 100%;
+
+    }
+}
