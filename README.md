@@ -11,8 +11,3 @@ Trata-se de um clone da página inicial do Discord, focado em responsividade e a
 - Layout responsivo para desktop, tablet e mobile  
 - Uso de flexbox e media queries para adaptação do conteúdo  
 - Imagens e botões ajustados para diferentes resoluções  
-
-## Como visualizar  
-1. Clone este repositório:  
-   ```bash
-   git clone https://github.com/seu-usuario/discord-clone-responsive.git
